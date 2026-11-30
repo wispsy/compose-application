@@ -23,13 +23,13 @@ The implementation queue is in [the Project](https://github.com/orgs/wispsy/proj
 
 ## Existing owning contracts
 
-- [API Store protocol](https://github.com/wispsy/expose_api/blob/main/src/expose_api/stores.py)
-- [API SQLite contract issue](https://github.com/wispsy/expose_api/issues/6)
-- [API Backpack adapter issue](https://github.com/wispsy/expose_api/issues/10)
-- [API WebSocket contract issue](https://github.com/wispsy/expose_api/issues/8)
-- [API identity and record access issue](https://github.com/wispsy/expose_api/issues/12)
-- [Spatial typed input issue](https://github.com/wispsy/spatial_ui/issues/7)
-- [Spatial hosting/transport issue](https://github.com/wispsy/spatial_ui/issues/11)
+- [API Store protocol](https://github.com/wispsy/expose-api/blob/main/src/expose_api/stores.py)
+- [API SQLite contract issue](https://github.com/wispsy/expose-api/issues/6)
+- [API Backpack adapter issue](https://github.com/wispsy/expose-api/issues/10)
+- [API WebSocket contract issue](https://github.com/wispsy/expose-api/issues/8)
+- [API identity and record access issue](https://github.com/wispsy/expose-api/issues/12)
+- [Spatial typed input issue](https://github.com/wispsy/spatial-ui/issues/7)
+- [Spatial hosting/transport issue](https://github.com/wispsy/spatial-ui/issues/11)
 - [Pretty Notebook server-state guarantees](https://github.com/wispsy/pretty-notebook/blob/main/docs/server-state.md)
 - [pocket-python application engine](https://github.com/wispsy/pocket-python/issues/601)
 
