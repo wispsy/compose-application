@@ -28,8 +28,8 @@ tabular = [
 ]
 
 [project.urls]
-Source = "https://github.com/wispsy/compose_application"
-Issues = "https://github.com/wispsy/compose_application/issues"
+Source = "https://github.com/wispsy/compose-application"
+Issues = "https://github.com/wispsy/compose-application/issues"
 Project = "https://github.com/orgs/wispsy/projects/18"
 
 [build-system]

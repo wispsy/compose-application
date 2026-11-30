@@ -1,4 +1,4 @@
-# compose_application
+# compose-application
 
 Initial PyPI preview: **0.1.0a1**. Optional profiles use published independent
 packages; generated projects select exact package-index versions.
@@ -16,7 +16,7 @@ Optional composition of typed storage, APIs and spatial interfaces.
 It coordinates optional use of `backpack-store`, `expose-api` and `spatial-ui`,
 with `enforce-type` validation and a pocket-python Track B application target.
 
-- Repository: `wispsy/compose_application`
+- Repository: `wispsy/compose-application`
 - Distribution: `compose-application`
 - Import: `compose_application`
 - Python: 3.14 or newer
@@ -76,7 +76,7 @@ separate from CPython service support.
 
 ## Typed UI reference
 
-The optional [persistent typed UI](docs/ui-reference.md) combines public spatial_ui
+The optional [persistent typed UI](docs/ui-reference.md) combines public spatial-ui
 forms with the checked REST reference. Use `uv sync --locked --extra ui`, then
 `uv run --locked --extra ui python -m compose_application.ui serve --database ./work-items.sqlite3`.
 The preview remains on loopback, with independent browser drafts, checked edits,
