@@ -2,6 +2,7 @@
 name = "compose-application"
 version = "0.1.0a1"
 description = "Optional composition of typed storage, APIs and spatial interfaces."
+keywords = ["application-composition", "asgi", "typed-data"]
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE.md"]
