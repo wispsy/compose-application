@@ -402,7 +402,7 @@ def main():
             stage("build")
             artifacts = args.artifacts.resolve() if args.artifacts else work / "artifacts"
             if not args.artifacts:
-                run("uv", "build", "--no-sources", "--out-dir", artifacts, cwd=ROOT)
+                run("ev", "build", "--backend", "declared", "--dist", artifacts, ".", cwd=ROOT)
             wheels, sources = list(artifacts.glob("*.whl")), list(artifacts.glob("*.tar.gz"))
             if len(wheels) != 1 or len(sources) != 1:
                 raise RuntimeError("Expected one wheel and one source distribution.")
