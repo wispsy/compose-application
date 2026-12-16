@@ -1,4 +1,13 @@
-# compose-application
+<table>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/wispsy/compose-application/main/docs/assets/compose-application-avatar.png" width="75" alt="" /></td>
+    <td>
+      <h1>compose-application</h1>
+      <a href="https://pypi.org/project/compose-application/"><img src="https://img.shields.io/pypi/v/compose-application" alt="PyPI" /></a>
+      <a href="https://pypi.org/project/compose-application/"><img src="https://img.shields.io/pypi/pyversions/compose-application" alt="Supported Python versions" /></a>
+    </td>
+  </tr>
+</table>
 
 Initial PyPI preview: **0.1.0a1**. Optional profiles use published independent
 packages; generated projects select exact package-index versions.
@@ -27,6 +36,14 @@ Application profiles explicitly select integrations and dependencies. The source
 provides owned persistent REST and typed UI references. Track B browser-local
 runtime support retains its separate application gates.
 
+## Quickstart
+```sh
+python -m pip install compose-application
+python -m compose_application.projects ./garden-board --name garden-board --profile service
+```
+The generated project contains its own dependency and application configuration.
+See [reference projects](#reference-projects) to run the generated service.
+
 ## Plan and development queue
 
 - [Tabular Interfaces plan](IMPLEMENTATION_PLAN.md) and
@@ -44,6 +61,8 @@ adapter and an extraction inventory of Pretty Notebook's storage behavior.
 
 ## Development
 
+Build both distributions with `uvx --from "evok==0.8.0" ev build --backend declared`.
+
 ```sh
 uv sync --locked
 uv run --locked python scripts/check_contracts.py
@@ -55,9 +74,7 @@ The distribution check builds and installs both wheel and source distributions
 into independent temporary environments outside the checkout. CI runs it on
 Linux, macOS and Windows using Python 3.14.
 
-The initial preview is published as `compose-application==0.1.0a1`. Package installation and hosted
-deployment require their own selected scope and authorization. License terms
-will be selected before publication.
+The initial preview is published as `compose-application==0.1.0a1`. See the [MIT license](LICENSE.md) and the selected deployment profile.
 ## Service composition
 
 The optional [CPython service profile](docs/service-profile.md) provides explicit
