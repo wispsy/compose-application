@@ -1,6 +1,6 @@
 [project]
 name = "compose-application"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "Optional composition of typed storage, APIs and spatial interfaces."
 keywords = ["application-composition", "asgi", "typed-data"]
 readme = "README.md"

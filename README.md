@@ -3,8 +3,9 @@
     <td><img src="https://raw.githubusercontent.com/wispsy/compose-application/main/docs/assets/compose-application-avatar.png" width="75" alt="" /></td>
     <td>
       <h1>compose-application</h1>
-      <a href="https://pypi.org/project/compose-application/"><img src="https://img.shields.io/pypi/v/compose-application" alt="PyPI" /></a>
-      <a href="https://pypi.org/project/compose-application/"><img src="https://img.shields.io/pypi/pyversions/compose-application" alt="Supported Python versions" /></a>
+      <a href="https://github.com/wispsy/compose-application/actions/workflows/checks.yaml"><img src="https://img.shields.io/badge/CI%20%F0%9F%8D%91-private-blue" alt="CI 🍑 | private" /></a>
+      <a href="https://pypi.org/project/compose-application/"><img src="https://img.shields.io/pypi/v/compose-application" alt="pypi | version" /></a>
+      <a href="#quickstart"><img src="https://img.shields.io/badge/python-3.14%2B-blue" alt="python | 3.14+" /></a>
     </td>
   </tr>
 </table>
@@ -15,7 +16,7 @@ packages; generated projects select exact package-index versions.
 published artifacts from main development. Historical qualification manifests
 remain unchanged; index qualification uses docs/release-sources-v1.json.
 
-The optional [compiled validation reference](docs/validation-reference.md)
+The optional [compiled validation reference](https://github.com/wispsy/compose-application/blob/main/docs/validation-reference.md)
 selects the expose-api Enforce Type adapter explicitly and qualifies it through
 persistent checked HTTP and independent process restart.
 
@@ -49,10 +50,10 @@ See [reference projects](#reference-projects) to run the generated service.
 - [Tabular Interfaces plan](IMPLEMENTATION_PLAN.md) and
   [cross-repository Project](https://github.com/orgs/wispsy/projects/19)
 - [Cohesion Block A Project](https://github.com/orgs/wispsy/projects/18)
-- [Architecture charter](docs/cohesion-block-a.md)
-- [Shared contract register](docs/contracts.md)
-- [Track B workload and prerequisite probes](docs/track-b-workload.md)
-- [Roadmap and owning issues](docs/roadmap.md)
+- [Architecture charter](https://github.com/wispsy/compose-application/blob/main/docs/cohesion-block-a.md)
+- [Shared contract register](https://github.com/wispsy/compose-application/blob/main/docs/contracts.md)
+- [Track B workload and prerequisite probes](https://github.com/wispsy/compose-application/blob/main/docs/track-b-workload.md)
+- [Roadmap and owning issues](https://github.com/wispsy/compose-application/blob/main/docs/roadmap.md)
 
 Issues hold scope, acceptance criteria and dependencies. The organization Project
 coordinates the repositories without replacing their existing development queues.
@@ -74,26 +75,26 @@ The distribution check builds and installs both wheel and source distributions
 into independent temporary environments outside the checkout. CI runs it on
 Linux, macOS and Windows using Python 3.14.
 
-The initial preview is published as `compose-application==0.1.0a1`. See the [MIT license](LICENSE.md) and the selected deployment profile.
+The initial preview is published as `compose-application==0.1.0a2`. See the [MIT license](LICENSE.md) and the selected deployment profile.
 ## Service composition
 
-The optional [CPython service profile](docs/service-profile.md) provides explicit
+The optional [CPython service profile](https://github.com/wispsy/compose-application/blob/main/docs/service-profile.md) provides explicit
 configuration and an asynchronous application context owning validated storage,
 the typed resource and the ASGI app. Install with `uv sync --extra service`;
 base imports remain independent of the integration packages.
 
-The [persistent REST reference](docs/rest-reference.md) adds synthetic work-item
+The [persistent REST reference](https://github.com/wispsy/compose-application/blob/main/docs/rest-reference.md) adds synthetic work-item
 CRUD with checked revisions and real HTTP/process-restart acceptance. Run
 `python -m compose_application.reference check` in the selected service environment.
 
-The [compatibility matrix](docs/compatibility.md) qualifies immutable minimum
+The [compatibility matrix](https://github.com/wispsy/compose-application/blob/main/docs/compatibility.md) qualifies immutable minimum
 and current development profiles, installed artifacts and code-upgrade recovery.
 CI retains exact per-platform receipts; browser application acceptance remains
 separate from CPython service support.
 
 ## Typed UI reference
 
-The optional [persistent typed UI](docs/ui-reference.md) combines public spatial-ui
+The optional [persistent typed UI](https://github.com/wispsy/compose-application/blob/main/docs/ui-reference.md) combines public spatial-ui
 forms with the checked REST reference. Use `uv sync --locked --extra ui`, then
 `uv run --locked --extra ui python -m compose_application.ui serve --database ./work-items.sqlite3`.
 The preview remains on loopback, with independent browser drafts, checked edits,
@@ -101,7 +102,7 @@ explicit conflict/merge choices and durable SQLite records. The `check` command
 provides 15 form/REST checks across process restart; CI also exercises the actual
 UI in Chromium and the optional profile in installed wheel/source environments.
 
-The optional [protected native live reference](docs/live-reference.md) adds
+The optional [protected native live reference](https://github.com/wispsy/compose-application/blob/main/docs/live-reference.md) adds
 same-origin cookie verification, per-principal native UI sessions and persistent
 single-record WebSocket snapshots. Install with `uv sync --locked --extra live`.
 The caller supplies existing credentials and a WebSocket-capable ASGI host;
@@ -123,9 +124,9 @@ Select `service` for checked REST, `ui` for the loopback typed workspace, or
 `live` for a protected native ASGI factory with caller-supplied credentials,
 origin and host. Each project selects the exact qualified composition preview from PyPI.
 Generation installs nothing. Matching repeat requests leave owner edits and
-data untouched. See the [layout, setup and acceptance](docs/reference-projects.md).
+data untouched. See the [layout, setup and acceptance](https://github.com/wispsy/compose-application/blob/main/docs/reference-projects.md).
 
-The optional [persistent read-only and editable table reference](docs/tabular-reference.md)
+The optional [persistent read-only and editable table reference](https://github.com/wispsy/compose-application/blob/main/docs/tabular-reference.md)
 provides dataset sorting, literal search, column controls and pagination over
 protected registered records without changing stored values or revisions.
 Explicit editable mode adds checked scalar saves, preserved conflict drafts
@@ -148,4 +149,4 @@ the existing exclusive creation/repeat-preservation behavior. Generated source
 owns the finite application service, Carets model and typed commands; it does
 not require a Compose Application runtime. `check` is headless; interactive
 terminal input currently requires POSIX. Existing service/ui/live source
-selections remain compatible. See [terminal projects](docs/terminal-projects.md).
+selections remain compatible. See [terminal projects](https://github.com/wispsy/compose-application/blob/main/docs/terminal-projects.md).
