@@ -13,7 +13,7 @@ from tempfile import TemporaryDirectory
 from .terminal_templates import TerminalProjectSpec, render_terminal_project
 
 
-REFERENCE_VERSION = "0.1.0a1"
+REFERENCE_VERSION = "0.1.0a2"
 REFERENCE_SOURCE = "pypi:compose-application==" + REFERENCE_VERSION
 PROFILES = ("service", "ui", "live")
 _RESERVED = set(sys.stdlib_module_names) | {

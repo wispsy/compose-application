@@ -11,19 +11,22 @@ authors = [{ name = "ellainng" }]
 dependencies = []
 
 [project.optional-dependencies]
-validation = ["expose-api[backpack,enforce-type]==0.2.0"]
-service = ["expose-api[backpack]==0.2.0"]
+validation = ["expose-api[backpack,enforce-type]==0.2.0", "enforce-type==0.2.0"]
+service = ["expose-api[backpack]==0.2.0", "enforce-type==0.2.0"]
 ui = [
     "expose-api[backpack]==0.2.0",
+    "enforce-type==0.2.0",
     "spatial-ui==0.1.1",
 ]
 live = [
     "expose-api[backpack]==0.2.0",
+    "enforce-type==0.2.0",
     "spatial-ui==0.1.1",
 ]
 
 tabular = [
     "expose-api[backpack]==0.2.0",
+    "enforce-type==0.2.0",
     "spatial-ui==0.1.1",
     "headless-spreadsheets==0.1.1",
 ]
