@@ -38,7 +38,7 @@
         "revision": null
       },
       "enforce-type": {
-        "version": "0.2.0",
+        "version": "0.2.1",
         "revision": null
       }
     }
@@ -70,7 +70,7 @@
         "revision": null
       },
       "enforce-type": {
-        "version": "0.2.0",
+        "version": "0.2.1",
         "revision": null
       }
     },
@@ -94,7 +94,7 @@
         "revision": null
       },
       "enforce-type": {
-        "version": "0.2.0",
+        "version": "0.2.1",
         "revision": null
       }
     },
@@ -112,7 +112,7 @@
     "evidence": "Separate finite prerequisite probes; browser view/storage grants remain dependency gated."
   },
   "composition": {
-    "version": "0.1.0a1",
+    "version": "0.1.0a2",
     "revision": null
   }
 }
