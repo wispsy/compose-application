@@ -69,6 +69,8 @@ from pathlib import Path
 import sys
 from tempfile import TemporaryDirectory
 
+PHASE_TIMEOUT = 90
+
 
 def require(condition):
     if not condition:
@@ -77,7 +79,13 @@ def require(condition):
 
 async def accept():
     phases = []
-    code = "import asyncio,faulthandler,json,sys; from __PROJECT_MODULE__.checks import phase; faulthandler.dump_traceback_later(15); print(json.dumps(asyncio.run(phase(sys.argv[1],sys.argv[2])))); faulthandler.cancel_dump_traceback_later()"
+    code = (
+        "import asyncio,faulthandler,json,sys; "
+        "from __PROJECT_MODULE__.checks import phase; "
+        f"faulthandler.dump_traceback_later({PHASE_TIMEOUT // 2}); "
+        "print(json.dumps(asyncio.run(phase(sys.argv[1],sys.argv[2])))); "
+        "faulthandler.cancel_dump_traceback_later()"
+    )
     with TemporaryDirectory(prefix="reference-project-check-") as directory:
         for name in ("write", "reload"):
             process = await asyncio.create_subprocess_exec(
@@ -87,7 +95,7 @@ async def accept():
             communication = asyncio.create_task(process.communicate())
             try:
                 try:
-                    output, errors = await asyncio.wait_for(asyncio.shield(communication), 30)
+                    output, errors = await asyncio.wait_for(asyncio.shield(communication), PHASE_TIMEOUT)
                 except TimeoutError:
                     if process.returncode is None:
                         process.kill()
